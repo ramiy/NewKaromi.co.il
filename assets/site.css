@@ -356,27 +356,22 @@ form .pill:disabled { opacity: .7; cursor: wait }
   .brand { inline-size: 138px }
   .call { min-block-size: 40px; padding: 8px 13px; font-size: .91rem; margin-inline-end: 10px; gap: 7px }
   .call .icon { width: 17px; height: 17px }
-  .hero { display: flex; flex-direction: column }
+  .hero, .thanks { display: flex; flex-direction: column }
   .hero-inner { display: contents }
   .intro { padding-block: 46px 20px; inline-size: 88%; max-inline-size: none; margin-inline: auto }
-  .hero .stage, .hero .pager { order: 1 }
-  .hero .pager { align-self: center; margin: 0 0 24px }
-  .hero .stage::after, .hero .stage:has(img:nth-child(2):not([hidden]))::after {
+  .stage, .pager { order: 1 }
+  .stage::after, .stage:has(img:nth-child(2):not([hidden]))::after {
     background: linear-gradient(180deg, #011e25, transparent 23%), linear-gradient(0deg, #011e25, transparent 31%);
   }
   .stage { position: relative; height: clamp(250px, 69vw, 360px) }
   .stage img, .stage img:nth-child(2) { inline-size: 100%; object-position: 12% center }
   .stage img:nth-child(2) { object-position: 48% 25%; block-size: 100%; mask-image: none }
-  .stage::after, .stage:has(img:nth-child(2):not([hidden]))::after {
-    background: linear-gradient(0deg, #011e25, transparent 31%);
-  }
-  .pager { position: relative; align-self: flex-start; margin-inline-start: 6%; inset: auto; order: -1; margin-block-start: -38px; gap: 12px }
+  .pager { position: relative; align-self: center; margin: 0 0 24px; inset: auto; gap: 12px }
   .pager .round { width: 38px; height: 38px; background: #011e2580 }
   .pager .round:hover { background: white }
   .pager .controls { gap: 7px }
   .pager .counter { gap: 8px; font-size: .85rem }
   .pager .track { inline-size: 56px }
-  .stage { order: -2 }
   .kicker:lang(en) { font-size: .74rem; margin-block-end: 13px }
   .kicker::before { inline-size: 30px }
   h1 { font-size: clamp(2.6rem, 11.8vw, 4rem) }
@@ -428,8 +423,8 @@ form .pill:disabled { opacity: .7; cursor: wait }
   .quick-contact .icon { width: 21px; height: 21px }
   .quick-chat .icon { width: 24px; height: 24px }
   .quick-contact span { white-space: nowrap }
-  .thanks { padding-block: 0 64px }
-  .thanks .wrap { padding-block-start: 14px }
+  .thanks { padding-block: 46px 24px }
+  .thanks .wrap { padding-block-end: 20px }
   .thanks .wrap > * { max-inline-size: none }
 }
 @media (width < 390px) {
