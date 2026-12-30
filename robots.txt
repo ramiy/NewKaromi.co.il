@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://newkaromi.co.il/sitemap_index.xml
