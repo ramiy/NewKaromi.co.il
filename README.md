@@ -12,7 +12,7 @@ The [public sitemap](https://newkaromi.co.il/page-sitemap.xml) listed two pages.
 | Desktop and phone versions of each block | Consolidate under `#services`, `#gallery`, `#about` and `#contact`. The four old CF7 fragments lead to the shared form. |
 | [Confirmation](https://newkaromi.co.il/thanks/) | Keep for successful inquiries with direct phone, WhatsApp and home links. Exclude from indexing and the search sitemap. |
 | `/lp/` | The original confirmation page linked to a 404. Its replacement links directly to `/`. No server redirect was installed. |
-| Telephone, email and WhatsApp | Direct links are preserved. The floating buttons on both pages use the original WhatsApp number and the published national telephone number. The footer sharing menu and Facebook link were removed. |
+| Telephone, email and WhatsApp | Direct links are preserved. The floating buttons on all three pages use +972526249798 for WhatsApp and the published national telephone number. The footer sharing menu and Facebook link were removed. |
 
 Edit text and metadata in `index.html` and `thanks/index.html`. Update the header and footer in both files together. Maintain the homepage Organization data with contact details. Shared styling, icons and behavior are in `assets/site.css`, `assets/icons.svg` and `assets/site.js`. Each gallery link points directly to the full image. The hero counter and progress track use the number of images in the homepage `.stage` element. Append new slides with a Hebrew alt description and the `hidden` attribute.
 
